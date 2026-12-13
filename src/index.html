@@ -4,17 +4,47 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="./output.css" rel="stylesheet">
-  <title>Tailwind Utility Classes</title>
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description" content="A practical Tailwind CSS design system with reusable components, color palettes, and design tokens.">
+  <title>HA Freelance — Tailwind Design System</title>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased p-6 md:p-10">
-  <div class="max-w-5xl mx-auto space-y-12">
-    <header>
-      <h1 class="text-4xl font-bold tracking-tight text-slate-900">Tailwind Utility Classes</h1>
-      <p class="mt-2 text-lg text-slate-600">💬 Welcome to the HA Freelance Tailwind CSS design system — a practical tour of colours, components, and utilities.</p>
+  <main class="showcase-shell max-w-5xl mx-auto space-y-12">
+    <header class="showcase-hero">
+      <div class="hero-topline">
+        <a class="brand-mark" href="./" aria-label="HA Freelance design system home">HA</a>
+        <span class="hero-eyebrow">HA Freelance <span aria-hidden="true">/</span> Design system</span>
+        <span class="version-chip"><span class="status-dot"></span> Tailwind CSS 4</span>
+      </div>
+      <div class="hero-copy">
+        <p class="hero-kicker">A thoughtful foundation for better interfaces</p>
+        <h1>Design with clarity.<br><span>Build with confidence.</span></h1>
+        <p class="hero-description">A practical library of reusable components, color, and layout patterns — made to help every screen feel considered and consistent.</p>
+        <a class="hero-cta" href="#components">Explore the library <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
     </header>
 
+    <nav class="quick-nav" aria-label="Jump to a section">
+      <span class="quick-nav-label">Jump to</span>
+      <a href="#components">Components</a>
+      <a href="#buttons">Buttons</a>
+      <a href="#forms">Forms</a>
+      <a href="#colors">Color system</a>
+      <a href="#typography">Typography</a>
+    </nav>
+
+    <div class="library-intro">
+      <div>
+        <p class="section-kicker">The toolkit</p>
+        <h2>Everything in its right place.</h2>
+      </div>
+      <p>Browse practical examples, from the smallest type scale to complete interface patterns. Each section is built to be explored and reused.</p>
+    </div>
+
     <!-- Typography -->
-    <section>
+    <section id="typography">
       <h2 class="text-2xl font-semibold mb-4 text-slate-800">Typography</h2>
       <div class="space-y-3 bg-white rounded-xl p-6 shadow-soft">
         <p class="text-xs text-slate-500">text-xs</p>
@@ -54,7 +84,7 @@
     </section>
 
     <!-- Colors & Backgrounds -->
-    <section>
+    <section id="colors">
       <h2 class="text-2xl font-semibold mb-4 text-slate-800">Colors & Backgrounds</h2>
       <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
         <div class="bg-red-500 text-white p-4 rounded-lg text-center text-sm">bg-red-500</div>
@@ -72,7 +102,7 @@
     </section>
 
     <!-- Flex & Grid -->
-    <section>
+    <section id="grid">
       <h2 class="text-2xl font-semibold mb-4 text-slate-800">Flex & Grid</h2>
       <div class="space-y-4">
         <div class="bg-white rounded-xl p-4 shadow-soft">
@@ -361,7 +391,7 @@ animate-spin, animate-ping, animate-pulse, animate-bounce
     </section>
 
     <!-- Icon Library -->
-    <section>
+    <section id="icons">
       <h2 class="text-2xl font-semibold mb-2 text-slate-800">Icon Library</h2>
       <p class="text-slate-600 mb-6">Complete icon set organized by category. All icons use inline SVGs with currentColor.</p>
 
@@ -2270,7 +2300,7 @@ space-y-4    /* vertical stack */</code></pre>
     </section>
 
     <!-- Components Library -->
-    <section>
+    <section id="components">
       <h2 class="text-2xl font-semibold mb-2 text-slate-800">Components Library</h2>
       <p class="text-slate-600 mb-6">Complete component library for the HA Freelance design system.</p>
 
@@ -2821,7 +2851,7 @@ space-y-4    /* vertical stack */</code></pre>
         </p>
       </div>
     </section>
-  </div>
+  </main>
 
   <script>
     function setTheme(name) {
