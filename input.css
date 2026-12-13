@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Custom soft shadows as CSS variables */
+:root {
+  --shadow-soft-sm: 0 2px 8px -2px rgb(0 0 0 / 0.08), 0 1px 2px -1px rgb(0 0 0 / 0.04);
+  --shadow-soft: 0 4px 16px -4px rgb(0 0 0 / 0.1), 0 2px 6px -2px rgb(0 0 0 / 0.05);
+  --shadow-soft-md: 0 8px 24px -6px rgb(0 0 0 / 0.12), 0 4px 10px -4px rgb(0 0 0 / 0.06);
+}
+
+/* Example of using the import + custom properties */
+@layer utilities {
+  .shadow-soft-md {
+    box-shadow: var(--shadow-soft-md);
+  }
+}

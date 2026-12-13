@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* ============================================
+   Main stylesheet — Tailwind + design tokens
+   ============================================ */
+
+/* HA Freelance Brand Colours */
+@theme {
+  --color-brand-background: #3B35AF;
+  --color-brand-webpage: #32288C;
+  --color-brand-icon: #9DACFB;
+}
+
+/* Theme tokens (CSS variables for dynamic theming) */
+:root {
+  --brand-background: #3B35AF;
+  --brand-webpage: #32288C;
+  --brand-icon: #9DACFB;
+
+  --theme-primary: #3B35AF;
+  --theme-primary-rgb: 59 53 175;
+  --theme-surface: #ffffff;
+  --theme-text: #0f172a;
+  --theme-muted: #64748b;
+  --theme-shadow: 0 8px 24px -6px #FFF0F510, 0 4px 10px -4px #FFF0F510;
+}
+
+/* Soft shadow design system */
+@theme {
+  --shadow-soft-sm: 0 2px 8px -2px rgb(0 0 0 / 0.08), 0 1px 2px -1px rgb(0 0 0 / 0.04);
+  --shadow-soft: 0 4px 16px -4px rgb(0 0 0 / 0.1), 0 2px 6px -2px rgb(0 0 0 / 0.05);
+  --shadow-soft-md: 0 8px 24px -6px rgb(0 0 0 / 0.12), 0 4px 10px -4px rgb(0 0 0 / 0.06);
+  --shadow-soft-lg: 0 12px 40px -8px rgb(0 0 0 / 0.14), 0 6px 16px -6px rgb(0 0 0 / 0.08);
+  --shadow-soft-xl: 0 20px 50px -12px rgb(0 0 0 / 0.16), 0 8px 20px -8px rgb(0 0 0 / 0.1);
+}
+
+/* Base styles */
+@layer base {
+  body {
+    @apply bg-brand-background text-slate-800 antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+/* Utility helpers */
+@layer utilities {
+  .shadow-soft-md {
+    box-shadow: var(--shadow-soft-md);
+  }
+
+  .bg-primary {
+    background-color: var(--theme-primary);
+  }
+
+  .text-primary {
+    color: var(--theme-primary);
+  }
+}
