@@ -435,3 +435,16 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+/* Code examples are text, and their scroll containers cannot expand grids. */
+.showcase-shell pre {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.showcase-shell pre code { white-space: pre; }
+.showcase-shell form input { min-width: 0; }
+.showcase-shell input[aria-invalid="true"] { border-color: #dc2626; }
+@media (max-width: 640px) {
+  .showcase-shell > section, .showcase-shell .grid > *, .showcase-shell .flex > * { min-width: 0; }
+  #profile-dialog { max-width: calc(100% - 32px); }
+}

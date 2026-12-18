@@ -13,7 +13,7 @@ npm run build
 ```
 
 Open `src/index.html` in a browser to view the main showcase. The build writes
-the generated stylesheet to `src/output.css`.
+the generated stylesheets to `src/output.css` and `tailwind-colors.css`. The palette page works without a CDN. The sign-up form and profile are local design-system demos, not a real authentication service.
 
 ## Deploy
 

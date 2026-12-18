@@ -4,25 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Full Color Palette + Soft Shadow Design System</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          boxShadow: {
-            'soft-sm': '0 2px 8px -2px rgba(0, 0, 0, 0.08), 0 1px 2px -1px rgba(0, 0, 0, 0.04)',
-            'soft': '0 4px 16px -4px rgba(0, 0, 0, 0.1), 0 2px 6px -2px rgba(0, 0, 0, 0.05)',
-            'soft-md': '0 8px 24px -6px rgba(0, 0, 0, 0.12), 0 4px 10px -4px rgba(0, 0, 0, 0.06)',
-            'soft-lg': '0 12px 40px -8px rgba(0, 0, 0, 0.14), 0 6px 16px -6px rgba(0, 0, 0, 0.08)',
-            'soft-xl': '0 20px 50px -12px rgba(0, 0, 0, 0.16), 0 8px 20px -8px rgba(0, 0, 0, 0.1)',
-            'soft-colored': '0 8px 30px -6px rgba(99, 102, 241, 0.25), 0 4px 12px -4px rgba(99, 102, 241, 0.15)',
-            'soft-warm': '0 8px 30px -6px rgba(251, 146, 60, 0.25), 0 4px 12px -4px rgba(251, 146, 60, 0.12)',
-            'soft-cool': '0 8px 30px -6px rgba(14, 165, 233, 0.22), 0 4px 12px -4px rgba(14, 165, 233, 0.12)',
-          }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="./tailwind-colors.css">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
   <div class="max-w-7xl mx-auto p-6 md:p-10">
@@ -255,7 +237,7 @@ theme: {
 }
 
 // Usage
-<div class="shadow-soft-md">...</div></code></pre>
+&lt;div class="shadow-soft-md"&gt;...&lt;/div&gt;</code></pre>
       </div>
     </section>
 
@@ -366,7 +348,7 @@ theme: {
           <p class="text-sm text-slate-600 mb-3">Map variables into your theme so you can use utilities:</p>
           <pre class="bg-slate-900 text-slate-100 text-xs p-3 rounded-lg overflow-x-auto"><code>// tailwind.config.js
 colors: {
-  primary: 'rgb(var(--theme-primary-rgb) / <alpha-value>)',
+  primary: 'rgb(var(--theme-primary-rgb) / &lt;alpha-value&gt;)',
   surface: 'var(--theme-surface)',
 }</code></pre>
           <p class="text-xs text-slate-500 mt-2">Then use <code class="bg-slate-100 px-1 rounded">bg-primary</code>, <code class="bg-slate-100 px-1 rounded">text-primary</code>, etc.</p>
