@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="./output.css" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <meta name="theme-color" content="#f6f7fb">
   <meta name="description" content="A practical Tailwind CSS design system with reusable components, color palettes, and design tokens.">
   <title>HA Freelance — Tailwind Design System</title>
@@ -12,8 +13,7 @@
   <main class="showcase-shell max-w-5xl mx-auto space-y-12">
     <header class="showcase-hero">
       <div class="hero-topline">
-        <a class="brand-mark" href="./" aria-label="HA Freelance design system home">HA</a>
-        <span class="hero-eyebrow">HA Freelance <span aria-hidden="true">/</span> Design system</span>
+        <a class="brand-logo" href="./" aria-label="HA Freelance design system home"><img src="./assets/ha-freelance-logo.png" alt="Ha Freelance as designer system" width="2000" height="2000"></a>
         <span class="version-chip"><span class="status-dot"></span> Tailwind CSS 4</span>
       </div>
       <div class="hero-copy">
@@ -2851,6 +2851,9 @@ space-y-4    /* vertical stack */</code></pre>
         </p>
       </div>
     </section>
+    <footer class="brand-footer" aria-label="Site footer">
+      <a class="brand-logo" href="./" aria-label="HA Freelance design system home"><img src="./assets/ha-freelance-logo.png" alt="Ha Freelance as designer system" width="2000" height="2000" loading="lazy"></a>
+    </footer>
   </main>
 
   <dialog id="profile-dialog" aria-labelledby="profile-title" class="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft-xl w-[calc(100%-2rem)] max-w-sm m-auto backdrop:bg-slate-900/50">

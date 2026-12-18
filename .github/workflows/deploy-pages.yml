@@ -37,6 +37,7 @@ jobs:
         run: |
           mkdir -p _site
           cp src/index.html src/output.css _site/
+          cp -r src/assets _site/assets
           cp tailwind-colors.html tailwind-colors.css _site/
 
       - name: Upload Pages artifact
