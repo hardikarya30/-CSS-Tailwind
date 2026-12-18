@@ -478,3 +478,57 @@ body {
   .hero-topline .version-chip { margin-left: 0; }
   .brand-footer { padding: 8px 0; }
 }
+
+/* Desktop workspaces: CSS viewport widths, not physical display resolutions.
+   Keep the existing phone/tablet layout and scale the showcase on Mac windows. */
+@media (min-width: 1024px) {
+  .showcase-shell {
+    width: min(1320px, calc(100% - 80px));
+  }
+  .showcase-shell > section {
+    min-width: 0;
+  }
+  .showcase-shell .grid > * {
+    min-width: 0;
+  }
+  .quick-nav {
+    gap: 8px;
+    padding: 10px 12px;
+  }
+}
+@media (min-width: 1536px) {
+  .showcase-shell {
+    width: min(1600px, calc(100% - 112px));
+    padding-top: 48px;
+  }
+  .showcase-shell > * + * {
+    margin-top: 32px;
+  }
+  .showcase-hero {
+    padding: 64px;
+  }
+  .hero-copy {
+    max-width: 860px;
+  }
+  .hero-copy h1 {
+    font-size: clamp(64px, 4.5vw, 88px);
+  }
+  .hero-description {
+    max-width: 60ch;
+    font-size: 18px;
+  }
+  .hero-orbit, .hero-orbit-two {
+    width: 540px;
+  }
+  .showcase-shell > section {
+    padding: 40px;
+  }
+}
+@media (min-width: 1920px) {
+  .showcase-shell {
+    width: min(1920px, calc(100% - 144px));
+  }
+  .showcase-hero {
+    padding: 76px;
+  }
+}
