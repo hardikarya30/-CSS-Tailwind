@@ -2549,10 +2549,25 @@ space-y-4    /* vertical stack */</code></pre>
             <span class="text-xs bg-slate-100 text-slate-500 px-2 py-1 rounded">Component</span>
           </div>
           <div class="space-y-3">
-            <input type="text" placeholder="Enter text..." class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-background outline-none">
-            <select class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white">
-              <option>Select option</option>
-            </select>
+            <div>
+              <label for="support-topic" class="block text-sm font-medium text-slate-700 mb-2">What do you need help with?</label>
+              <select id="support-topic" name="support-topic" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm bg-white focus:ring-2 focus:ring-brand-background outline-none">
+                <option value="" selected disabled>Select a support topic</option>
+                <option value="technical">Fix issues / error messages</option>
+                <option value="signup">Help with sign-up</option>
+                <option value="signin">Help with sign-in</option>
+                <option value="recovery">Recover your access</option>
+                <option value="payment">Payment issues</option>
+                <option value="downloads">Downloads and resource access</option>
+                <option value="account">Account and profile settings</option>
+                <option value="feedback">Feedback and suggestions</option>
+                <option value="other">Anything else?</option>
+              </select>
+            </div>
+            <div>
+              <label for="support-details" class="block text-sm font-medium text-slate-700 mb-2">Tell us more</label>
+              <input id="support-details" name="support-details" type="text" placeholder="Describe your issue..." class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-background outline-none">
+            </div>
           </div>
         </div>
 
